@@ -374,3 +374,4 @@ document.addEventListener('DOMContentLoaded', function() {
     console.log('Recipe Finder App loaded successfully!');
     console.log('Try searching for:', searchSuggestions.join(', '));
 });
+// 
